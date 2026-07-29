@@ -1,0 +1,50 @@
+# ============================================================================
+# Python / ML Project .gitignore
+# ============================================================================
+
+# ---------- Byte-compiled / optimized ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Distribution / packaging ----------
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ---------- Data (download from Kaggle, do not commit) ----------
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# ---------- Generated outputs ----------
+*.pdf
+/tmp/
+
+# ---------- IDE / Editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- OS-specific ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- Misc ----------
+.agents/
+.gemini/
